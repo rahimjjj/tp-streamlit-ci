@@ -1,0 +1,1 @@
+streamlit>=1.39pandas>=2.0pytest>=8.0flake8>=7.0
